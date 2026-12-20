@@ -1,6 +1,6 @@
 {
   "name": "miserjs",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "JavaScript port of Mary Jean Winter's Miser text adventure game, originally released in 1981 for the Commodore PET series of computers.",
   "keywords": [
     "text adventure",
@@ -19,7 +19,7 @@
     "dist"
   ],
   "exports": "./dist/engine/miserjs-engine.mjs",
-  "browser": "./dist/browser/miserjs-engine-1.1.0.mjs",
+  "browser": "./dist/browser/miserjs-engine-1.1.1.mjs",
   "type": "module",
   "bin": {
     "miserjs": "dist/node/miserjs-node.js"
@@ -28,7 +28,7 @@
     "type": "git",
     "url": "git+https://github.com/KristinaRC/MiserJS.git"
   },
-  "packageManager": "npm@12.2.0+sha1.c276cadf785c1018d82dd287fe7742567055efb9",
+  "packageManager": "npm@12.2.3+sha1.cfd03796843cc9ae26c7034ab99bae6c002a4ba4",
   "scripts": {
     "start": "node dist/node/miserjs-node.js",
     "miserjs": "node dist/node/miserjs-node.js",
@@ -38,10 +38,10 @@
   },
   "engines": {
     "node": ">=24.0.0",
-    "npm": ">=12.2.0"
+    "npm": ">=12.2.3"
   },
   "devDependencies": {
     "picocolors": "^1.1.1",
-    "terser": "^5.51.2"
+    "terser": "^5.51.4"
   }
 }
